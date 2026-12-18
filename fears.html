@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<!-- SCAREDY 겁쟁이 — the fears · concept, design & code by ghostly.grl ♥ -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>the fears — SCAREDY 겁쟁이</title>
+  <meta name="description" content="an energy drink from euljiro, seoul, made with a very big tiger who is afraid of everything. four cans, four fears.">
+  <meta name="author" content="ghostly.grl">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..900&family=Sofia+Sans+Extra+Condensed:wght@500..900&family=Black+Han+Sans&family=East+Sea+Dokdo&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/fears.css">
+</head>
+<body data-page="fears">
+
+  <div class="cur" aria-hidden="true"><i></i><b></b></div>
+
+  <header class="hd">
+    <a class="hd-logo" href="index.html" aria-label="scaredy, home">SCAREDY</a>
+    <nav class="hd-nav" aria-label="main">
+      <a href="fears.html">the fears</a>
+      <a href="the-tiger.html">the tiger</a>
+      <a href="the-wall.html">the wall</a>
+      <a href="find-us.html">find us</a>
+    </nav>
+    <p class="hd-bpm" aria-hidden="true">♥ <b class="js-bpm">72</b> bpm</p>
+    <a class="hd-box" href="box.html">box <b class="js-box">0</b></a>
+    <button class="hd-menu" type="button" aria-expanded="false">menu</button>
+  </header>
+
+  <div class="cv" aria-hidden="true"><canvas></canvas></div>
+
+  <main>
+
+    <!-- ═══════════ pick one: they turn round when you look at them ═══════════ -->
+    <section class="pk">
+      <h1><span>pick your</span> <span>fear</span></h1>
+      <div class="pk-l">
+        <a class="pk-i" href="#monday" data-cur="07:00" style="--bg:#d7ff1e;--w:#ff2e9a"><img src="img/CANS/monday.png" alt=""><b>monday</b></a>
+        <a class="pk-i" href="#unknown-caller" data-cur="pick up?" style="--bg:#5a1fff;--w:#d7ff1e"><img src="img/CANS/unknown-caller.png" alt=""><b>unknown caller</b></a>
+        <a class="pk-i" href="#we-need-to-talk" data-cur="hey" style="--bg:#ff6408;--w:#0a0809"><img src="img/CANS/we-need-to-talk.png" alt=""><b>we need to talk</b></a>
+        <a class="pk-i" href="#seen-23-41" data-cur="✓✓" style="--bg:#ff2e9a;--w:#d7ff1e"><img src="img/CANS/seen-23-41.png" alt=""><b>seen 23:41</b></a>
+      </div>
+    </section>
+
+    <!-- ═══════════ 1 · monday: snooze it. it gets wider every time ═══════════ -->
+    <section class="ch ch--mon" id="monday">
+      <h2 class="mon-w"><span class="sr">monday</span></h2>
+      <div class="spot" data-id="monday" data-rz="-.09" data-cur="turn him"></div>
+      <div class="pl">
+        <p class="clk" aria-live="polite"><span class="js-clk">07:00</span></p>
+        <button class="sn" type="button" data-cur="9 minutes">snooze</button>
+        <p class="pl-o js-mon" aria-live="polite">it's only an alarm. you can stop whenever you want.</p>
+      </div>
+      <div class="in">
+        <p class="in-ko" lang="ko">월요일</p>
+        <p>it comes every week and every week you act surprised. tastes like the alarm, but nice about it.</p>
+        <dl><dt>tastes like</dt><dd>blood orange · chilli</dd><dt>best at</dt><dd>07:00, sunday night at the latest</dd><dt>caffeine</dt><dd>80 mg</dd></dl>
+        <button class="btn js-take" type="button" data-id="monday" data-cur="tsk">take one · ₩3,500</button>
+      </div>
+    </section>
+
+    <!-- ═══════════ 2 · unknown caller: the answer button doesn't want to be pressed ═══════════ -->
+    <section class="ch ch--unk" id="unknown-caller">
+      <h2 class="unk-w">unknown<br>caller</h2>
+      <div class="spot" data-id="unknown-caller" data-rz=".16" data-cur="turn him"></div>
+      <div class="pl">
+        <p class="unk-n"><span class="js-num">+82 2-2265-??41</span></p>
+        <p class="pl-o js-unk" aria-live="polite">it's ringing. it's been ringing since tuesday.</p>
+        <div class="unk-b"><button class="no" type="button" data-cur="obviously">let it ring</button><button class="yes" type="button" data-cur="really?">answer</button></div>
+      </div>
+      <div class="in">
+        <p class="in-ko" lang="ko">모르는 번호</p>
+        <p>nobody has ever called with something good. very sour, then suddenly quiet, then it rings again.</p>
+        <dl><dt>tastes like</dt><dd>yuzu · green tea</dd><dt>best at</dt><dd>whenever you are holding the phone</dd><dt>caffeine</dt><dd>100 mg</dd></dl>
+        <button class="btn js-take" type="button" data-id="unknown-caller" data-cur="tsk">take one · ₩3,500</button>
+      </div>
+    </section>
+
+    <!-- ═══════════ 3 · we need to talk: you answer, they type. and type. and type ═══════════ -->
+    <section class="ch ch--tlk" id="we-need-to-talk">
+      <h2 class="sr">we need to talk</h2>
+      <div class="chat" aria-live="polite" data-lenis-prevent></div>
+      <div class="rep"></div>
+      <div class="spot" data-id="we-need-to-talk" data-rz=".08" data-cur="turn him"></div>
+      <div class="in">
+        <p class="in-ko" lang="ko">우리 얘기 좀 해</p>
+        <p>four words, no full stop. starts sweet. the ginger is waiting for you at the end of the sentence.</p>
+        <dl><dt>tastes like</dt><dd>green plum · ginger</dd><dt>best at</dt><dd>twenty minutes after "hey"</dd><dt>caffeine</dt><dd>120 mg</dd></dl>
+        <button class="btn js-take" type="button" data-id="we-need-to-talk" data-cur="tsk">take one · ₩3,500</button>
+      </div>
+    </section>
+
+    <!-- ═══════════ 4 · seen 23:41: send another one. go on ═══════════ -->
+    <section class="ch ch--sen" id="seen-23-41">
+      <h2 class="sr">seen 23:41</h2>
+      <ul class="msg" aria-live="polite"><li>haha</li></ul>
+      <div class="sen-b">
+        <p class="sen-t">seen <b>23:41</b></p>
+        <p class="pl-o js-sen">and that was <b class="js-ago">0 seconds</b> ago.</p>
+        <button class="btn btn--k" type="button" data-cur="don't">send another one</button>
+      </div>
+      <div class="spot" data-id="seen-23-41" data-rz="-.12" data-cur="turn him"></div>
+      <div class="in">
+        <p class="in-ko" lang="ko">읽씹</p>
+        <p>two small ticks and then nothing. our strongest can. the salt is not from the sea.</p>
+        <dl><dt>tastes like</dt><dd>black grape · sea salt</dd><dt>best at</dt><dd>23:42, 23:43, 23:44</dd><dt>caffeine</dt><dd>140 mg</dd></dl>
+        <button class="btn js-take" type="button" data-id="seen-23-41" data-cur="tsk">take one · ₩3,500</button>
+      </div>
+    </section>
+
+    <!-- ═══════════ the four hearts ═══════════ -->
+    <section class="hb">
+      <h2>how fast<br>is yours?</h2>
+      <ul></ul>
+      <div class="hb-f">
+        <p>one box, four cans, one of each fear. they feel safer together.</p>
+        <button class="btn js-all" type="button" data-cur="all four">take all four · ₩12,000</button>
+        <a class="btn btn--line" href="index.html#your-fear" data-cur="be honest">print your own</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ft">
+    <p class="ft-say js-ft">they can hear you.</p>
+    <div class="ft-cols">
+      <p>scaredy 겁쟁이<br>supyo-ro, euljiro 3-ga<br>jung-gu, seoul</p>
+      <p><a href="fears.html">the fears</a><br><a href="the-tiger.html">the tiger</a><br><a href="the-wall.html">the wall</a></p>
+      <p><a href="find-us.html">find us</a><br><a href="box.html">box</a></p>
+      <p>not for children, tigers,<br>or anyone already shaking.<br>© <span class="js-year">2026</span> scaredy</p>
+      <p class="ft-sign">ghostly.grl ♥</p>
+    </div>
+    <p class="ft-big" aria-label="scaredy"></p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="https://unpkg.com/three@0.147.0/build/three.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/logos.js"></script>
+  <script src="js/cans.js"></script>
+  <script src="js/fears.js"></script>
+</body>
+</html>
+<!--
+        /\_/\
+       ( O.O )   the cat is not scared.
+        > ^ <    the cat is standing like this on purpose.
+       /  ♥  \
+      (_|   |_)  ghostly.grl ♥
+-->

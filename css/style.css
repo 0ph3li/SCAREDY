@@ -1,0 +1,95 @@
+/* ═══════════════════════════════════════════════════════════════
+   SCAREDY 겁쟁이 — shared
+   black, and five colours that shout because they're nervous
+   concept, design & code by ghostly.grl ♥
+   ═══════════════════════════════════════════════════════════════ */
+:root {
+  --black: #0a0809; --violet: #5a1fff; --lilac: #b65cff; --pink: #ff2e9a; --orange: #ff6408; --lime: #d7ff1e; --white: #fff6fd;
+  --logo: 'Anybody', 'Arial Black', sans-serif;
+  --head: 'Sofia Sans Extra Condensed', 'Arial Narrow', sans-serif;
+  --ko: 'Black Han Sans', sans-serif;
+  --hand: 'East Sea Dokdo', cursive;
+  --pad: clamp(16px, 2.2vw, 36px);
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { background: var(--black); overflow-x: clip; }
+body { font: 600 clamp(18px, 1.55vw, 27px)/1.18 var(--head); color: var(--white); background: var(--black); overflow-x: clip; -webkit-font-smoothing: antialiased; }
+body.is-loading { overflow: hidden; height: 100svh; }
+img, canvas { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+button, input { font: inherit; color: inherit; background: none; border: 0; border-radius: 0; }
+button { cursor: pointer; }
+ul { list-style: none; }
+h1, h2, h3 { font: inherit; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+::selection { background: var(--lime); color: var(--black); }
+:focus-visible { outline: 3px solid var(--lime); outline-offset: 3px; }
+
+/* ═══════════ the highlighter label: the one ui shape of the site ═══════════ */
+.tag { display: inline-block; padding: .08em .34em .1em; border-radius: .16em; font-weight: 800; line-height: 1; text-transform: uppercase; transform: rotate(-2deg); color: var(--black); background: var(--lime); }
+.tag--pink { background: var(--pink); transform: rotate(1.6deg); }
+.tag--s { font-size: .8em; }
+.tag--xl { font-size: clamp(38px, 4.3vw, 76px); }
+.btn { display: inline-block; padding: .5em .8em .54em; border-radius: .22em; font-weight: 800; font-size: clamp(20px, 1.65vw, 28px); line-height: 1; text-transform: uppercase; color: var(--black); background: var(--lime); transition: transform .18s cubic-bezier(.3, 2, .5, 1), background .15s; }
+.btn:hover { animation: shiver .16s linear infinite; background: var(--white); }
+.btn:active { transform: scale(.9); }
+.btn--k { background: var(--black); color: var(--lime); }
+.btn--k:hover { color: var(--black); }
+.btn--line { background: none; color: inherit; box-shadow: inset 0 0 0 2px currentColor; }
+.btn--line:hover { color: var(--black); }
+.lnk { font-weight: 800; text-transform: uppercase; border-bottom: 3px solid; }
+@keyframes shiver { 0%, 100% { translate: 0 0; rotate: 0deg; } 25% { translate: -2px 1px; rotate: -.5deg; } 50% { translate: 2px -1px; rotate: .4deg; } 75% { translate: -1px -1px; rotate: .3deg; } }
+
+/* ═══════════ image slots ═══════════ */
+.slot { position: relative; overflow: hidden; background: color-mix(in srgb, currentColor 14%, transparent); outline: 2px dashed currentColor; outline-offset: -8px; }
+.slot::after { content: attr(data-kind) ' · ' attr(data-img) '\A' attr(data-note); white-space: pre-line; position: absolute; inset: 0; display: grid; place-content: center; text-align: center; padding: 18px; font: 700 clamp(13px, 1vw, 17px)/1.15 var(--head); letter-spacing: .02em; overflow: hidden; }
+.slot > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; }
+.slot.has-img { outline: 0; background: none; }
+.slot.has-img::after { display: none; }
+.slot--cut { overflow: visible; }
+.slot--cut > img { object-fit: contain; object-position: 50% 100%; }
+
+/* ═══════════ header ═══════════ */
+.hd { position: fixed; z-index: 60; inset: 0 0 auto; display: flex; align-items: center; gap: clamp(14px, 2vw, 34px); padding: 12px var(--pad); font-weight: 800; text-transform: uppercase; line-height: 1; transition: translate .4s cubic-bezier(.6, 0, .2, 1); }
+.hd.is-hidden { translate: 0 -110%; }
+.hd > *, .hd-nav a { background: var(--black); color: var(--white); border-radius: .22em; padding: .4em .5em .44em; }
+.hd-logo { font: 900 1em/1 var(--logo); font-stretch: 120%; margin-right: auto; color: var(--lime) !important; }
+.hd-nav { display: flex; gap: 4px; padding: 0 !important; background: none !important; }
+.hd-nav a:hover, .hd-nav a[aria-current] { background: var(--lime); color: var(--black); rotate: -2deg; }
+.hd-bpm { min-width: 6.2em; text-align: center; color: var(--pink) !important; }
+.hd-box { background: var(--pink) !important; color: var(--black) !important; }
+.hd-box.is-bump { animation: shiver .14s linear 4; }
+.hd-menu { display: none; }
+
+/* ═══════════ cursor: a star with the shakes ═══════════ */
+.cur { display: none; }
+.has-cur, .has-cur * { cursor: none !important; }
+.has-cur .cur { display: block; position: fixed; z-index: 100; left: 0; top: 0; pointer-events: none; }
+.cur i { position: absolute; width: 34px; height: 34px; margin: -17px; background: var(--black); clip-path: polygon(50% 0, 61% 39%, 100% 50%, 61% 61%, 50% 100%, 39% 61%, 0 50%, 39% 39%); transition: scale .25s cubic-bezier(.3, 2, .5, 1); }
+.cur i::after { content: ''; position: absolute; inset: 5px; background: var(--lime); clip-path: inherit; }
+.cur b { position: absolute; left: 14px; top: 12px; white-space: nowrap; padding: .12em .4em .16em; border-radius: .2em; background: var(--black); color: var(--lime); font-size: 18px; font-weight: 800; line-height: 1; text-transform: uppercase; rotate: -3deg; scale: 0; transform-origin: 0 0; transition: scale .2s cubic-bezier(.3, 1.8, .5, 1); }
+.cur.is-hot b { scale: 1; } .cur.is-hot i { scale: 1.5; animation: shiver .12s linear infinite; }
+.cur.is-off { opacity: 0; }
+
+/* ═══════════ the big roar (type it yourself: ↑↑↓↓←→←→ba) ═══════════ */
+.roar { position: fixed; inset: 0; z-index: 90; display: grid; place-content: center; background: var(--lime); color: var(--black); font: 400 48vw/.9 var(--ko); animation: shiver .08s linear infinite; pointer-events: none; }
+
+/* ═══════════ footer ═══════════ */
+.ft { position: relative; overflow: clip; background: var(--pink); color: var(--black); padding: clamp(60px, 9vw, 150px) var(--pad) 0; }
+.ft-say { font-weight: 900; font-size: clamp(52px, 10vw, 180px); line-height: .84; text-transform: uppercase; letter-spacing: -.01em; }
+.ft-cols { position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: 24px clamp(28px, 5vw, 90px); margin-top: clamp(36px, 5vw, 80px); font-weight: 700; }
+.ft-cols a:hover { background: var(--black); color: var(--lime); }
+.ft-sign { margin-left: auto; font: 400 clamp(38px, 3.4vw, 60px)/.8 var(--hand); }
+.ft-big { display: flex; justify-content: space-between; height: 25vw; margin: 3vw calc(var(--pad) * -1 + .6vw) 0; overflow: clip; font: 900 25.6vw/1 var(--logo); line-height: 25vw; }
+.ft-big span { display: block; will-change: transform; }
+
+@media (max-width: 820px) {
+  .hd-bpm { display: none; }
+  .hd-menu { display: block; background: var(--lime); color: var(--black); }
+  .hd > .hd-menu { background: var(--lime); color: var(--black); text-transform: uppercase; font-weight: 800; }
+  .hd-nav { position: fixed; inset: 0; z-index: -1; flex-direction: column; justify-content: center; padding: 0 var(--pad) !important; gap: 0; background: var(--violet) !important; border-radius: 0 !important; visibility: hidden; clip-path: inset(0 0 100%); transition: clip-path .4s cubic-bezier(.7, 0, .2, 1), visibility 0s .4s; }
+  .is-menu .hd-nav { visibility: visible; clip-path: inset(0); transition: clip-path .4s cubic-bezier(.7, 0, .2, 1); }
+  .hd-nav a { font-size: 21vw; font-weight: 900; line-height: .86; padding: 0 .06em; background: none; }
+  .ft-sign { margin-left: 0; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; } }

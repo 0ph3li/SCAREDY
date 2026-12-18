@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<!--
+  ╭─────────────────────────────────────────────────────────────╮
+  │  SCAREDY 겁쟁이 — the energy drink that's afraid of you.     │
+  │  fear is free energy. we put it in a can.                   │
+  │  euljiro · seoul                                            │
+  │                                                             │
+  │  concept, design & code by ghostly.grl ♥                    │
+  ╰─────────────────────────────────────────────────────────────╯
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SCAREDY 겁쟁이 — fear is free energy</title>
+  <meta name="description" content="an energy drink from euljiro, seoul, made with a very big tiger who is afraid of everything. four cans, four fears.">
+  <meta name="author" content="ghostly.grl">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..900&family=Sofia+Sans+Extra+Condensed:wght@500..900&family=Black+Han+Sans&family=East+Sea+Dokdo&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body class="is-loading" data-page="index">
+
+  <!-- ═══════════ loader: an enormous roar, then an apology ═══════════ -->
+  <div class="ld" aria-hidden="true">
+    <p class="ld-roar" lang="ko"><span>어</span><span>흥</span></p>
+    <p class="ld-eep">…sorry.</p>
+  </div>
+
+  <div class="cur" aria-hidden="true"><i></i><b></b></div>
+
+  <header class="hd">
+    <a class="hd-logo" href="index.html" aria-label="scaredy, home">SCAREDY</a>
+    <nav class="hd-nav" aria-label="main">
+      <a href="fears.html">the fears</a>
+      <a href="the-tiger.html">the tiger</a>
+      <a href="the-wall.html">the wall</a>
+      <a href="find-us.html">find us</a>
+    </nav>
+    <p class="hd-bpm" aria-hidden="true">♥ <b class="js-bpm">72</b> bpm</p>
+    <a class="hd-box" href="box.html">box <b class="js-box">0</b></a>
+    <button class="hd-menu" type="button" aria-expanded="false">menu</button>
+  </header>
+
+  <main>
+
+    <!-- ═══════════ the show: one sticky stage, four real 3d cans. hero → the label unrolls → four fears → line-up ═══════════ -->
+    <section class="show" aria-label="scaredy energy drink">
+      <div class="stage">
+
+        <!-- behind the cans -->
+        <div class="rows" aria-hidden="true"></div>
+
+        <div class="label">
+          <div class="label-l">
+            <h3 class="tag tag--lime">what's inside</h3>
+            <p>sparkling water, green tea from the south coast, sour fruit, ginseng, a bit of salt and something that moved behind you.</p>
+            <h3 class="tag tag--pink">fear facts</h3> <span class="tag tag--lime tag--s">per 330 ml</span>
+            <dl>
+              <dt>energy</dt><dd>54 kcal</dd>
+              <dt>caffeine</dt><dd>up to 140 mg</dd>
+              <dt>sugar</dt><dd>less than you fear</dd>
+              <dt>courage</dt><dd>0 g</dd>
+              <dt>doing it anyway</dt><dd>100%</dd>
+            </dl>
+            <p class="label-big">OPEN.<br>SHAKE.<br>(YOU, NOT IT.)</p>
+          </div>
+          <div class="label-r">
+            <h2><span class="tag tag--pink tag--xl">what is</span><br><span class="tag tag--lime tag--xl">a scaredy?</span></h2>
+            <p>it's the cold second before you press send. the heart going, the hands going, everything suddenly very awake.</p>
+            <p>that second is the strongest energy drink in the world, and you make it yourself, for free.</p>
+            <p class="label-tags"><span class="tag tag--lime tag--s">it's loud.</span> <span class="tag tag--pink tag--s">it's sour.</span> <span class="tag tag--lime tag--s">it's hiding.</span></p>
+            <p class="label-big">WE CANNED<br>THAT SECOND</p>
+          </div>
+        </div>
+
+        <div class="fbgs" aria-hidden="true"></div>
+
+        <canvas class="cans" aria-hidden="true"></canvas>
+
+        <!-- in front of the cans -->
+        <div class="hero-fg">
+          <h1 class="sr">scaredy, the energy drink for people who are afraid of everything</h1>
+          <p class="hero-a">an energy drink<br>for people who are<br>afraid of everything</p>
+          <p class="hero-b"><span lang="ko">겁쟁이</span><br>made in euljiro, seoul<br>by a very nervous tiger</p>
+          <p class="hero-c"><span class="tag tag--lime">fear is free energy</span></p>
+          <p class="hero-d">scroll. slowly, please.</p>
+        </div>
+
+        <div class="ffgs"></div>
+
+        <div class="line-fg">
+          <h2>scared of <br>all of them?</h2>
+          <div>
+            <p>one box, four cans, one of each fear. they feel safer together.</p>
+            <button class="btn js-all" type="button" data-cur="all four">take all four · ₩12,000</button>
+            <a class="btn btn--line" href="fears.html" data-cur="look closer">see the fears</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ side effects: the lines don't want to come in. the photos push them ═══════════ -->
+    <section class="fx">
+      <p class="fx-k"><span class="tag tag--pink">known side effects</span></p>
+      <ul class="fx-l">
+        <li><span>you open</span><div class="slot" data-img="HOME/effect-email.jpg" data-kind="PHOTO" data-note="close-up, wide eyes lit by a screen"></div><span>the email</span></li>
+        <li><span>you</span><div class="slot" data-img="HOME/effect-call.jpg" data-kind="PHOTO" data-note="hand with rings holding a phone and a can"></div><span>call back</span></li>
+        <li><span>you say it</span><div class="slot" data-img="HOME/effect-say.jpg" data-kind="PHOTO" data-note="open mouth, flash, very close"></div><span>out loud</span></li>
+        <li><span>you stay</span><div class="slot" data-img="HOME/effect-stay.jpg" data-kind="PHOTO" data-note="friends on a night street, cans in hand"></div><span>till four</span></li>
+      </ul>
+      <p class="fx-n">shaking hands are normal. that's just applause that hasn't found its other hand yet.</p>
+    </section>
+
+    <!-- ═══════════ the tiger: fur that stands on end, and a boo button ═══════════ -->
+    <section class="tg" id="tiger">
+      <canvas class="tg-fur" aria-hidden="true"></canvas>
+      <h2 class="tg-t"><span>three hundred kilos</span> <span><b>of</b> <b>nope</b></span></h2>
+      <div class="tg-who">
+        <div class="slot slot--cut" data-img="WALL/tiger.png" data-kind="DRAWING" data-alt="the scaredy tiger" data-note="the tiger, facing us, huge, trying to look fierce. transparent png, cropped flat at the bottom"></div>
+      </div>
+      <p class="tg-roar" aria-hidden="true" lang="ko">어흥</p>
+      <div class="tg-a">
+        <p>in old korean paintings there is often a tiger with crossed eyes and, above him, a magpie laughing at him. he was supposed to keep evil away from the house.</p>
+        <p>ours has the same job. he does it from under the table.</p>
+        <a class="lnk" href="the-tiger.html" data-cur="quietly">meet him properly</a>
+      </div>
+      <div class="tg-b">
+        <button class="boo" type="button" data-cur="don't">boo</button>
+        <p aria-live="polite" class="js-boo">he hasn't seen you yet.</p>
+      </div>
+    </section>
+
+    <!-- ═══════════ the wall: posters from the print shop downstairs, drag them ═══════════ -->
+    <section class="wl">
+      <header class="wl-h">
+        <h2>printed downstairs</h2>
+        <p>euljiro is where seoul prints everything. the presses start at seven and the tiger jumps every single time. move the posters, he won't mind. he will, but he won't say.</p>
+      </header>
+      <div class="wl-w">
+        <article class="po po--1 po--pink" data-cur="move it">
+          <p class="po-s">★ lost tiger ★</p>
+          <div class="slot" data-img="WALL/lost.png" data-kind="DRAWING" data-note="black ink head of the tiger, side view, teeth out"></div>
+          <p class="po-ko" lang="ko">호랑이를 찾습니다</p>
+          <p class="po-x"><span>last seen:<br>behind the sofa</span><span>very big teeth.<br>has never used them</span></p>
+        </article>
+        <article class="po po--2" data-cur="move it">
+          <div class="slot" data-img="WALL/hold.png" data-kind="PHOTO" data-note="person in a big coat hugging a can, hard flash"></div>
+          <p class="po-t">hold me<br>(330 ml)</p>
+        </article>
+        <article class="po po--3 po--black" data-cur="move it">
+          <p class="po-t">he bites</p>
+          <div class="slot" data-img="WALL/nails.png" data-kind="DRAWING" data-note="pink line drawing, the tiger biting his nails"></div>
+          <p class="po-t po-t--s">(his nails)</p>
+        </article>
+        <article class="po po--4 po--lime" data-cur="move it">
+          <p class="po-t">fear<br>nothing</p>
+          <p class="po-f">except mondays, phones, stairs in the dark, men called kevin, birds, the second email, balloons</p>
+        </article>
+        <article class="po po--5" data-cur="move it">
+          <div class="slot" data-img="WALL/dance.png" data-kind="PHOTO" data-note="blurry dancer, pink or red light"></div>
+          <p class="po-t">trembling<br>is dancing</p>
+        </article>
+        <article class="po po--6 po--violet" data-cur="move it">
+          <p class="po-ko po-ko--xl" lang="ko">어<br>흥</p>
+          <p class="po-f">(please imagine this louder)</p>
+        </article>
+      </div>
+      <a class="btn" href="the-wall.html" data-cur="more paper">see the whole wall</a>
+    </section>
+
+    <!-- ═══════════ your fear: type it, the can prints it ═══════════ -->
+    <section class="yr" id="your-fear">
+      <div class="yr-can"></div>
+      <form class="yr-f" autocomplete="off">
+        <label for="fear">what are <em>you</em><br>scared of?</label>
+        <input id="fear" name="fear" maxlength="18" placeholder="small talk" data-cur="be honest">
+        <div class="yr-p">
+          <button class="chip" type="button">birds</button><button class="chip" type="button">my inbox</button><button class="chip" type="button">being perceived</button><button class="chip" type="button">being fine</button>
+        </div>
+        <button class="btn btn--k" type="submit" data-cur="print">put it in my box</button>
+        <p class="yr-o" aria-live="polite">one can, your fear on it. he'll be scared of it too, so that's two of you.</p>
+      </form>
+    </section>
+
+    <!-- ═══════════ the fridge light ═══════════ -->
+    <section class="fr">
+      <div class="slot" data-img="HOME/fridge.jpg" data-kind="PHOTO" data-note="full screen. shop fridge at night full of colourful cans, or a seoul convenience store from outside"></div>
+      <i class="fr-dark"></i>
+      <div class="fr-c">
+        <h2>the light<br>stays on</h2>
+        <div>
+          <p>it's <b class="js-clock">--:--</b> in seoul. <span class="js-awake"></span></p>
+          <ul>
+            <li><b>euljiro 3-ga</b> the fridge on the print shop stairs. all night.</li>
+            <li><b>mangwon</b> the laundrette, next to dryer six.</li>
+            <li><b>haebangchon</b> the small door with the lamp, on the left.</li>
+          </ul>
+          <a class="btn" href="find-us.html" data-cur="come with me">find a fridge</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ═══════════ footer: seven letters that duck when you come close ═══════════ -->
+  <footer class="ft">
+    <p class="ft-say js-ft">they can hear you.</p>
+    <div class="ft-cols">
+      <p>scaredy 겁쟁이<br>supyo-ro, euljiro 3-ga<br>jung-gu, seoul</p>
+      <p><a href="fears.html">the fears</a><br><a href="the-tiger.html">the tiger</a><br><a href="the-wall.html">the wall</a></p>
+      <p><a href="find-us.html">find us</a><br><a href="box.html">box</a></p>
+      <p>not for children, tigers,<br>or anyone already shaking.<br>© <span class="js-year">2026</span> scaredy</p>
+      <p class="ft-sign">ghostly.grl ♥</p>
+    </div>
+    <p class="ft-big" aria-label="scaredy"></p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="https://unpkg.com/three@0.147.0/build/three.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/logos.js"></script>
+  <script src="js/cans.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
+<!--
+        /\_/\
+       ( O.O )   the cat is not scared.
+        > ^ <    the cat is standing like this on purpose.
+       /  ♥  \
+      (_|   |_)  ghostly.grl ♥
+-->
